@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f7f4; /* Soft light mint background */
+    color: #2d3748;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #1b4332; /* Deep forest green */
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover, nav a.active {
+    color: #74c69d; /* Fresh light green highlight */
+    border-bottom: 2px solid #74c69d;
+    padding-bottom: 4px;
+}
+
+/* Main Content Box */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid #2d6a4f; /* Medium green accent border */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: #1b4332; /* Deep forest green */
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #2d6a4f; /* Medium emerald green */
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    color: #52796f;
+    font-size: 14px;
+}
+/* Contact Form Styles */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #1b4332;
+    margin-bottom: 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #b7e4c7;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #2d6a4f;
+    box-shadow: 0 0 4px rgba(45, 106, 79, 0.3);
+}
+
+.btn-submit {
+    background-color: #2d6a4f;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;/* Left-to-Right Scrolling Name Banner */
+.scrolling-banner {
+    width: 100%;
+    overflow: hidden; /* Hides the text outside the container edges */
+    background-color: #d8f3dc; /* Soft pale green strip */
+    padding: 8px 0;
+    margin-bottom: 18px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+.scrolling-banner span {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #1b4332; /* Deep forest green text */
+    animation: slideLeftToRight 8s linear infinite;
+}
+
+@keyframes slideLeftToRight {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(400%);
+    }
+}
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #1b4332;
+}
+/* CV Table Styling */
+.cv-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+.cv-table th, .cv-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #d8f3dc;
+}
+
+.cv-table th {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.cv-table tr:nth-child(even) {
+  background-color: #f8fbf9;
+}
+/* Contact Form Table Styling */
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.contact-table td {
+  padding: 12px 10px;
+  vertical-align: top;
+}
+
+.contact-table label {
+  font-weight: 600;
+  color: #1b4332;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.contact-table input[type="text"],
+.contact-table input[type="email"],
+.contact-table textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #95d5b2;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #f8fbf9;
+}
+
+.contact-table input:focus,
+.contact-table textarea:focus {
+  outline: none;
+  border-color: #2d6a4f;
+  background-color: #ffffff;
+}
+
+.submit-btn {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #1b4332;
+}
